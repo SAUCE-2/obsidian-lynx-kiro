@@ -256,6 +256,11 @@ settings:
   --link-external-color: var(--kr-blue);
   --link-external-color-hover: var(--kr-teal);
   --link-unresolved-color: var(--kr-faint);
+  --link-unresolved-decoration-style: dotted;
+  --kr-link-decoration: var(--link-decoration, underline) dotted;
+  --kr-link-decoration-hover: var(--link-decoration-hover, underline) dotted;
+  --kr-link-external-decoration: var(--link-external-decoration, underline) dotted;
+  --kr-link-external-decoration-hover: var(--link-external-decoration-hover, underline) dotted;
   --tag-color: var(--kr-lavender);
   --tag-background: color-mix(in srgb, var(--kr-accent) 12%, transparent);
   --tag-background-hover: color-mix(in srgb, var(--kr-accent) 20%, transparent);
@@ -626,6 +631,45 @@ settings:
 :is(.theme-dark, .theme-light) :is(input[data-task="d"], li[data-task="d"] > input, li[data-task="d"] > p > input).task-list-item-checkbox { /* down */
   --kr-task-color: var(--kr-red);
   --kr-task-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230e0c14' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 7l6 6 4-4 6 7M15 16h5v-5'/%3E%3C/svg%3E");
+}
+
+/* ---------- Links ---------- */
+:is(.theme-dark, .theme-light) :is(
+  .internal-link:not(.is-unresolved),
+  .metadata-link-inner:not(.is-unresolved),
+  .cm-s-obsidian .cm-hmd-internal-link:not(.is-unresolved) .cm-underline,
+  .cm-s-obsidian .cm-hmd-internal-link.cm-underline:not(.is-unresolved)
+) {
+  text-decoration: var(--kr-link-decoration);
+}
+
+:is(.theme-dark, .theme-light) :is(
+  .internal-link:not(.is-unresolved),
+  .metadata-link-inner:not(.is-unresolved),
+  .cm-s-obsidian .cm-hmd-internal-link:not(.is-unresolved) .cm-underline,
+  .cm-s-obsidian .cm-hmd-internal-link.cm-underline:not(.is-unresolved)
+):hover {
+  text-decoration: var(--kr-link-decoration-hover);
+}
+
+:is(.theme-dark, .theme-light) :is(
+  a.external-link,
+  .cm-s-obsidian .cm-link .cm-underline,
+  .cm-s-obsidian .cm-link.cm-underline,
+  .cm-s-obsidian .cm-url .cm-underline,
+  .cm-s-obsidian .cm-url.cm-underline
+) {
+  text-decoration: var(--kr-link-external-decoration);
+}
+
+:is(.theme-dark, .theme-light) :is(
+  a.external-link,
+  .cm-s-obsidian .cm-link .cm-underline,
+  .cm-s-obsidian .cm-link.cm-underline,
+  .cm-s-obsidian .cm-url .cm-underline,
+  .cm-s-obsidian .cm-url.cm-underline
+):hover {
+  text-decoration: var(--kr-link-external-decoration-hover);
 }
 
 /* ---------- Tables, highlights, footnotes, properties ---------- */
