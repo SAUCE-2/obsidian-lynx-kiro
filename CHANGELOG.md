@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.0](https://github.com/SAUCE-2/obsidian-lynx-kiro/compare/1.2.4...1.3.0) (2026-12-12)
+
+
+### Features
+
+* use dotted underlines for links ([#41](https://github.com/SAUCE-2/obsidian-lynx-kiro/issues/41)) ([e83758f](https://github.com/SAUCE-2/obsidian-lynx-kiro/commit/e83758f25bf9e02afb96f51574a1644871cb0166))
+
 ## [1.2.4](https://github.com/SAUCE-2/obsidian-lynx-kiro/compare/1.2.3...1.2.4) (2026-11-23)
 
 
